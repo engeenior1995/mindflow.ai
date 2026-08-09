@@ -1,0 +1,6 @@
+{
+  "name": "MindFlow AI",
+  "description": "A proactive mental wellness companion that detects stress patterns and provides AI-driven micro-interventions using deterministic stress scoring and Gemini intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
